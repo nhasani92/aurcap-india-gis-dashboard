@@ -19,6 +19,8 @@ An advanced, responsive GIS decision support system for urban climate resilience
 
 🔗 **Live Project**: [https://nhasani92.github.io/aurcap-india-gis-dashboard/](https://nhasani92.github.io/aurcap-india-gis-dashboard/)
 
+🎬 **Demo video (68 s)**: [demo/AURCAP_Demo.mp4](demo/AURCAP_Demo.mp4) – captioned walkthrough of the overview, heat, flood, infrastructure, scenario and reports modules across Hyderabad, Mumbai and Delhi NCR.
+
 ![Dashboard Overview](dashboard-overview.webp)
 
 
