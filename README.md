@@ -103,3 +103,12 @@ You need a simple static web server to run this project locally due to CORS and 
 | Component | Technology / Source |
 | :--- | :--- |
 | **Mapping Engine** | [Leaflet.js](https://leafletjs.com/) |
+
+## Ask AURCAP (Gemini)
+
+The **Ask AURCAP** button (bottom right) opens a chat panel backed by the
+[AURCAP Voice agent](https://github.com/nhasani92/aurcap-voice-agent), which runs on Google Cloud Run
+and answers with Gemini through Vertex AI. Ask about heat, flood risk or infrastructure in a Hyderabad
+demo locality; Gemini calls the agent's tools and the map flies to the place it found. If the agent
+can't be reached, the panel says so and the rest of the dashboard works as before. The version
+without the panel is kept on the `backup-before-gemini` branch.
